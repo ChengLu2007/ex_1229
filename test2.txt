@@ -1,5 +1,4 @@
-;jfakf
-ajsklf;fj
-asfajkl;asjf
-jklf;jk;jj;f
+int main(){
+  printf("Hello!");
 
+}
